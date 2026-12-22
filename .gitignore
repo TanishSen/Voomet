@@ -19,3 +19,6 @@ npm-debug.log*
 .idea
 .vscode
 data/
+
+# Local environment files
+.env
